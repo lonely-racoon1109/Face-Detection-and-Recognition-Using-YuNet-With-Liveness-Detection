@@ -1,0 +1,5 @@
+opencv-python  
+dilb 
+face-recognition 
+numpy 
+keras 
