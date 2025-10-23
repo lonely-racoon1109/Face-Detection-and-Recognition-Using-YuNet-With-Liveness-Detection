@@ -12,16 +12,17 @@ This project demonstrates a hybrid face recognition system combining deep learni
 - [Acknowledgments](#acknowledgments)
 
 ## Project Structure
-📦 Face-Detection-and-Recognition-Using-YuNet-With-Liveness-Detection
- ┣ 📂 student_faces
- ┣ 📜 face_detection_yunet_2023mar.onnx
- ┣ 📜 demo.py
- ┣ 📜 requirements.txt
- ┣ 📜 le.pickle
- ┣ 📜 liveness.keras
- ┣ 📜 README.md
- ┗ 📜 LICENSE
-
+```bash
+Face-Detection-and-Recognition-Using-YuNet-With-Liveness-Detection
+├── student_faces/
+├── face_detection_yunet_2023mar.onnx
+├── demo.py
+├── requirements.txt
+├── le.pickle
+├── liveness.keras
+├── README.md
+└── LICENSE
+```
 
 ## Features
 - Detects faces in real-time or from images/videos using **YuNet**.  
@@ -43,7 +44,7 @@ This project demonstrates a hybrid face recognition system combining deep learni
 Clone the repository:
 
 ```bash
-git clone https://github.com/username/Face-Detection-and-Recognition-Using-YuNet-With-Liveness-Detection.git
+git clone https://github.com/lonely-racoon1109/Face-Detection-and-Recognition-Using-YuNet-With-Liveness-Detection.git
 cd Face-Detection-and-Recognition-Using-YuNet-With-Liveness-Detection
 ```
 Create a virtual environment and install dependencies:
@@ -58,7 +59,7 @@ pip install -r requirements.txt
 
 To run the real-time face detection and recognition:
 ```bash
-python main.py
+python demo.py
 ```
 ## License
 This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
@@ -68,5 +69,5 @@ This project is licensed under the MIT License – see the [LICENSE](LICENSE) fi
 - [YuNet Face Detection Model](https://github.com/ShiqiYu/libfacedetection)
 - [dlib library](http://dlib.net/)
 - [face_recognition library](https://github.com/ageitgey/face_recognition)
-- [Liveness detection using OpenCV](https://pyimagesearch.com/2019/03/11/liveness-detection-with-opencv/)
+- [Liveness detection with OpenCV](https://pyimagesearch.com/2019/03/11/liveness-detection-with-opencv/)
 - Citation: Wu, W., Peng, H. & Yu, S. *YuNet: A Tiny Millisecond-level Face Detector.* Mach. Intell. Res. 20, 656–665 (2023). [https://doi.org/10.1007/s11633-023-1423-y](https://doi.org/10.1007/s11633-023-1423-y)
